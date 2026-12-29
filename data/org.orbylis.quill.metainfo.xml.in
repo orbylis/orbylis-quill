@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>com.oculusdesktop.quill</id>
-  <launchable type="desktop-id">com.oculusdesktop.quill.desktop</launchable>
-  <translation type="gettext">com.oculusdesktop.quill</translation>
+  <id>org.orbylis.quill</id>
+  <launchable type="desktop-id">org.orbylis.quill.desktop</launchable>
+  <translation type="gettext">org.orbylis.quill</translation>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
 
   <name>Quill</name>
   <summary>Write and edit documents</summary>
   <description>
-    <p>Quill is a word processor for Oculus Desktop. Open a document, write, format and lay it out, and save it again.</p>
+    <p>Quill is a word processor for Orbylis Desktop. Open a document, write, format and lay it out, and save it again.</p>
     <ul>
       <li>Opens and saves DOCX, ODT, RTF, HTML, Markdown and plain text, and opens legacy DOC files</li>
       <li>Real pages with zoom, a ruler for margins, indents and tabs, and split or side-by-side views</li>
@@ -20,7 +20,7 @@
       <li>Mail merge, envelopes and labels, content controls, and Read Aloud with the sentence highlighted</li>
       <li>Exports to PDF and prints</li>
     </ul>
-    <p>Quill's interface is native to Oculus Desktop and works with screen readers. Documents are laid out and rendered by the open-source WordCraft engine, which is available under the MIT or Apache-2.0 licenses.</p>
+    <p>Quill's interface is native to Orbylis Desktop and works with screen readers. Documents are laid out and rendered by the open-source WordCraft engine, which is available under the MIT or Apache-2.0 licenses.</p>
     <p>Complex documents may not look exactly as they do in other word processors. Quill is not affiliated with or endorsed by Microsoft.</p>
   </description>
 
@@ -40,15 +40,15 @@
   <screenshots>
     <screenshot type="default">
       <caption>Editing a document</caption>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/oculus-desktop/oculus-quill/main/data/screenshots/editing.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/orbylis/orbylis-quill/main/data/screenshots/editing.png</image>
     </screenshot>
     <screenshot>
       <caption>Finding text</caption>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/oculus-desktop/oculus-quill/main/data/screenshots/find.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/orbylis/orbylis-quill/main/data/screenshots/find.png</image>
     </screenshot>
     <screenshot>
       <caption>Dark style</caption>
-      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/oculus-desktop/oculus-quill/main/data/screenshots/dark.png</image>
+      <image type="source" width="1280" height="720">https://raw.githubusercontent.com/orbylis/orbylis-quill/main/data/screenshots/dark.png</image>
     </screenshot>
   </screenshots>
 
@@ -60,7 +60,7 @@
   <content_rating type="oars-1.1" />
 
   <provides>
-    <binary>com.oculusdesktop.quill</binary>
+    <binary>org.orbylis.quill</binary>
     <mediatype>application/vnd.openxmlformats-officedocument.wordprocessingml.document</mediatype>
     <mediatype>application/vnd.oasis.opendocument.text</mediatype>
     <mediatype>application/rtf</mediatype>
@@ -78,12 +78,12 @@
     <control>touch</control>
   </supports>
 
-  <url type="homepage">https://oculusdesktop.com/</url>
-  <url type="bugtracker">https://github.com/oculus-desktop/oculus-quill/issues</url>
-  <project_group>Oculus Desktop</project_group>
+  <url type="homepage">https://orbylis.org/</url>
+  <url type="bugtracker">https://github.com/orbylis/orbylis-quill/issues</url>
+  <project_group>Orbylis Desktop</project_group>
 
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
 
   <releases>

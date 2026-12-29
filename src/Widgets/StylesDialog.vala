@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Manage Styles: every style in the document, with its look, and the means to create, change, show
 // in the gallery or delete them. Built-in styles can be changed but not deleted.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.StylesDialog {
     private const string[] ALIGNS = { "left", "center", "right", "justify" };

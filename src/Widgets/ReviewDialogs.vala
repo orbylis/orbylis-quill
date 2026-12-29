@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Document-level review tools: restrict editing, compare, the accessibility checker and the
 // document inspector.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.ReviewDialogs {
     private Json.Object? object_of (string? json) {
@@ -30,7 +30,7 @@ namespace Quill.ReviewDialogs {
         box.append (InsertDialogs.labelled (_("Allowed editing"), mode));
         box.append (InsertDialogs.labelled (_("Password (optional)"), password));
 
-        var dialog = new OculusCraft.AlertDialog (_("Restrict Editing"),
+        var dialog = new OrbylisCraft.AlertDialog (_("Restrict Editing"),
             _("Limit what readers can change. Stopping protection needs the password, if one is set.")) {
             extra_child = box,
             icon_name = "dialog-password"
@@ -38,7 +38,7 @@ namespace Quill.ReviewDialogs {
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("stop", _("Stop Protection"));
         dialog.add_response ("apply", _("Restrict"));
-        dialog.set_response_appearance ("apply", OculusCraft.Appearance.SUGGESTED);
+        dialog.set_response_appearance ("apply", OrbylisCraft.Appearance.SUGGESTED);
         dialog.default_response = "apply";
         dialog.close_response = "cancel";
         dialog.response.connect ((response) => {
@@ -64,7 +64,7 @@ namespace Quill.ReviewDialogs {
     private async void run_checked (DocumentView view, Gtk.Widget parent, string command, string params) {
         var result = yield view.run (command, params);
         if (!result.ok) {
-            var failed = new OculusCraft.AlertDialog (_("That didn’t work"), result.error ?? _("Unknown error"));
+            var failed = new OrbylisCraft.AlertDialog (_("That didn’t work"), result.error ?? _("Unknown error"));
             failed.add_response ("close", _("Close"));
             failed.present (parent);
         }
@@ -102,7 +102,7 @@ namespace Quill.ReviewDialogs {
         string[] read = { "title", "subject", "creator", "keywords" };
         string[] write = { "title", "subject", "author", "keywords" };
         string[] labels = { _("Title:"), _("Subject:"), _("Author:"), _("Keywords:") };
-        var form = new OculusCraft.Form ();
+        var form = new OrbylisCraft.Form ();
         Gtk.Entry[] entries = {};
         for (int i = 0; i < read.length; i++) {
             var entry = new Gtk.Entry () {
@@ -111,7 +111,7 @@ namespace Quill.ReviewDialogs {
             form.row (labels[i], entry);
             entries += entry;
         }
-        var panel = new OculusCraft.Panel (_("Document Properties"), form, 420, _("Apply"));
+        var panel = new OrbylisCraft.Panel (_("Document Properties"), form, 420, _("Apply"));
         panel.applied.connect (() => {
             var b = new Json.Builder ();
             b.begin_object ();

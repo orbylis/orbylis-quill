@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=org.orbylis.quill
+Exec=@bindir@/org.orbylis.quill --gapplication-service

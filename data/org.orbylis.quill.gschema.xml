@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist>
-  <schema path="/com/oculusdesktop/quill/" id="com.oculusdesktop.quill">
+  <schema path="/org/orbylis/quill/" id="org.orbylis.quill">
     <key name="window-maximized" type="b">
       <default>false</default>
       <summary>Whether the window was maximized on last run</summary>

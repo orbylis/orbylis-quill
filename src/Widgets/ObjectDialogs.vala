@@ -1,12 +1,12 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Format Object: rotation, flipping, text wrapping and alternative text for the selected picture,
 // shape, text box or chart. Only what the user changed is sent, so opening the dialog and
 // applying it never disturbs anything else.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.ObjectDialogs {
     private const string[] TABLE_ALIGNS = { "left", "center", "right" };

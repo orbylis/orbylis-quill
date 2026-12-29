@@ -12,7 +12,7 @@ use std::ffi::{c_char, CStr, CString};
 use std::panic::{catch_unwind, AssertUnwindSafe};
 use std::path::Path;
 
-use oculus_craft_ffi::ffi::{panic_message, Slot};
+use orbylis_craft_ffi::ffi::{panic_message, Slot};
 use serde_json::{json, Value};
 use kurbo::Affine;
 use wordcraft_engine::render::{render_page, render_region, RenderOptions};
@@ -40,12 +40,12 @@ pub struct QeSession {
     slot: Slot,
 }
 
-oculus_craft_ffi::handle_exports!(QeSession, free: qe_session_free, error: qe_session_error, result: qe_session_result, string_free: qe_string_free);
+orbylis_craft_ffi::handle_exports!(QeSession, free: qe_session_free, error: qe_session_error, result: qe_session_result, string_free: qe_string_free);
 
-/// A rendered page: premultiplied RGBA8, see `oculus_craft_ffi::image`.
-pub type QeImage = oculus_craft_ffi::image::Image;
+/// A rendered page: premultiplied RGBA8, see `orbylis_craft_ffi::image`.
+pub type QeImage = orbylis_craft_ffi::image::Image;
 
-oculus_craft_ffi::image_exports!(QeImage, width: qe_image_width, height: qe_image_height, stride: qe_image_stride,
+orbylis_craft_ffi::image_exports!(QeImage, width: qe_image_width, height: qe_image_height, stride: qe_image_stride,
     pixels: qe_image_pixels, len: qe_image_len, revision: qe_image_revision, free: qe_image_free);
 
 fn system_region() -> Region {

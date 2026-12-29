@@ -1,12 +1,12 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Dialogs for the less common parts of a document: content controls, the source list and tables
 // of authorities, version history, password encryption, envelopes and labels, and merge rules.
 // Each gathers parameters and hands an engine command to the document view.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.AdvancedDialogs {
     private Json.Object? parse_object (string? text) {
@@ -40,7 +40,7 @@ namespace Quill.AdvancedDialogs {
     private async bool run_reporting (DocumentView view, Gtk.Widget parent, string command, string? params) {
         var result = yield view.run (command, params);
         if (!result.ok) {
-            var failed = new OculusCraft.AlertDialog (_("That didn’t work"), result.error ?? _("Unknown error"));
+            var failed = new OrbylisCraft.AlertDialog (_("That didn’t work"), result.error ?? _("Unknown error"));
             failed.add_response ("close", _("Close"));
             failed.present (parent);
         }
@@ -418,7 +418,7 @@ namespace Quill.AdvancedDialogs {
         dialog.applied.connect (() => {
             if (password.text != again.text) {
                 // Reopen with the explanation: the panel closes itself on apply.
-                var failed = new OculusCraft.AlertDialog (_("The passwords don’t match"), _("Type the same password twice."));
+                var failed = new OrbylisCraft.AlertDialog (_("The passwords don’t match"), _("Type the same password twice."));
                 failed.add_response ("close", _("Close"));
                 failed.present (parent);
                 return;

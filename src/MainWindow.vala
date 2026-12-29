@@ -1,9 +1,9 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-public class Quill.MainWindow : OculusCraft.DocumentWindow {
+public class Quill.MainWindow : OrbylisCraft.DocumentWindow {
     private Engine.Session session;
     public DocumentView document_view { get; private set; }
     private NavigationPane navigation_pane;
@@ -16,11 +16,11 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
     private Gtk.Paned document_paned;
     internal MirrorPane? mirror = null;
     private SimpleAction format_object_action;
-    // Header bar buttons use the full-colour 24px icons, as the other Oculus apps do.
+    // Header bar buttons use the full-colour 24px icons, as the other Orbylis apps do.
     private static Gtk.Button toolbar_button (string icon, string action, string label) {
         var button = new Gtk.Button () {
             child = new Gtk.Image.from_icon_name (icon) { icon_size = Gtk.IconSize.LARGE },
-            tooltip_markup = OculusCraft.Application.accel_tooltip (action, label),
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip (action, label),
             action_name = action
         };
         button.update_property (Gtk.AccessibleProperty.LABEL, label, -1);
@@ -55,7 +55,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
     private SimpleAction save_as_action;
     private SimpleAction export_action;
     private SimpleAction print_action;
-    private OculusCraft.Recovery.Entry? pending_recovery = null;
+    private OrbylisCraft.Recovery.Entry? pending_recovery = null;
 
     /** Extensions the engine can write. Anything else (a legacy .doc, say) is saved under a new name. */
     private const string[] OPENABLE = { "docx", "docm", "dotx", "dotm", "doc", "odt", "ott", "rtf", "md", "markdown", "txt", "html", "htm" };
@@ -104,7 +104,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         };
 
         var find_button = new Gtk.Button.from_icon_name ("edit-find-symbolic") {
-            tooltip_markup = OculusCraft.Application.accel_tooltip ("win.find", _("Find…")),
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.find", _("Find…")),
             action_name = "win.find"
         };
 
@@ -127,7 +127,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
 
         var welcome = new Granite.Placeholder (_("Write Something")) {
             description = _("Start a new document or open an existing one. Quill works with DOCX, ODT, RTF, Markdown and plain text."),
-            icon = new ThemedIcon ("com.oculusdesktop.quill")
+            icon = new ThemedIcon ("org.orbylis.quill")
         };
         var welcome_new = welcome.append_button (
             new ThemedIcon ("document-new"),
@@ -241,7 +241,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         } catch (Error e) {
             warning ("Ask tools: %s", e.message);
         }
-        ask_panel.use_tools (tools, "com.oculusdesktop.quill", "document.replace_selection");
+        ask_panel.use_tools (tools, "org.orbylis.quill", "document.replace_selection");
         ask_split = new Adw.OverlaySplitView () {
             content = split_view,
             sidebar = ask_panel,
@@ -796,7 +796,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
     }
 
     /** The open thesaurus dialog, if any (test access). */
-    public OculusCraft.ThesaurusDialog? thesaurus_dialog { get; private set; default = null; }
+    public OrbylisCraft.ThesaurusDialog? thesaurus_dialog { get; private set; default = null; }
 
     /** Synonyms for the word at the caret, or the first of the selection; false when there are none. */
     public async bool look_up () {
@@ -813,7 +813,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
             toast_overlay.add_toast (new Adw.Toast (_("Put the cursor in a word to look it up")));
             return false;
         }
-        var dialog = new OculusCraft.ThesaurusDialog () { transient_for = this };
+        var dialog = new OrbylisCraft.ThesaurusDialog () { transient_for = this };
         dialog.chosen.connect ((given, index, synonym) => {
             var b = new Json.Builder ();
             b.begin_object ().set_member_name ("with").add_string_value (synonym).end_object ();
@@ -896,12 +896,12 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
 
     private void show_new_comment () {
         var text = new Gtk.Entry () { activates_default = true };
-        var dialog = new OculusCraft.AlertDialog (_("New Comment"), null) {
+        var dialog = new OrbylisCraft.AlertDialog (_("New Comment"), null) {
             extra_child = InsertDialogs.labelled (_("Comment"), text), icon_name = "internet-chat"
         };
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("add", _("Add"));
-        dialog.set_response_appearance ("add", OculusCraft.Appearance.SUGGESTED);
+        dialog.set_response_appearance ("add", OrbylisCraft.Appearance.SUGGESTED);
         dialog.default_response = "add";
         dialog.close_response = "cancel";
         dialog.response.connect ((response) => {
@@ -1136,16 +1136,16 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
 
         var zoom_out = new Gtk.Button.from_icon_name ("zoom-out-symbolic") {
             action_name = "win.zoom-out",
-            tooltip_markup = OculusCraft.Application.accel_tooltip ("win.zoom-out", _("Zoom Out"))
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.zoom-out", _("Zoom Out"))
         };
         zoom_percent = new Gtk.Button.with_label ("100%") {
             action_name = "win.zoom-reset",
-            tooltip_markup = OculusCraft.Application.accel_tooltip ("win.zoom-reset", _("Reset Zoom"))
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.zoom-reset", _("Reset Zoom"))
         };
         zoom_percent.add_css_class (Granite.CssClass.NUMERIC);
         var zoom_in = new Gtk.Button.from_icon_name ("zoom-in-symbolic") {
             action_name = "win.zoom-in",
-            tooltip_markup = OculusCraft.Application.accel_tooltip ("win.zoom-in", _("Zoom In"))
+            tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.zoom-in", _("Zoom In"))
         };
         var fit_width = new Gtk.Button.from_icon_name ("zoom-fit-best-symbolic") {
             action_name = "win.zoom-fit-width",
@@ -1203,7 +1203,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         if (opening) {
             return;
         }
-        var chooser = new OculusCraft.TemplateChooser () {
+        var chooser = new OrbylisCraft.TemplateChooser () {
             title = _("New from Template"),
             accept_label = _("Create"),
             icon_name = "x-office-document"
@@ -1360,14 +1360,14 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
     private async string? ask_password (string name, bool wrong) {
         var entry = new Gtk.PasswordEntry () { show_peek_icon = true, activates_default = true };
         entry.update_property (Gtk.AccessibleProperty.LABEL, _("Password"), -1);
-        var dialog = new OculusCraft.AlertDialog (_("Enter the password for “%s”").printf (name),
+        var dialog = new OrbylisCraft.AlertDialog (_("Enter the password for “%s”").printf (name),
             wrong ? _("That password did not open the document. Try again.")
                   : _("This document is protected with a password.")) {
             extra_child = entry, icon_name = "dialog-password"
         };
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("open", _("Open"));
-        dialog.set_response_appearance ("open", OculusCraft.Appearance.SUGGESTED);
+        dialog.set_response_appearance ("open", OrbylisCraft.Appearance.SUGGESTED);
         dialog.default_response = "open";
         dialog.close_response = "cancel";
         Idle.add (() => {
@@ -1447,9 +1447,9 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         set_document_actions_enabled (state != null);
         undo_action.set_enabled (state != null && state.can_undo);
         redo_action.set_enabled (state != null && state.can_redo);
-        undo_button.tooltip_markup = OculusCraft.Application.accel_tooltip ("win.undo",
+        undo_button.tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.undo",
             state != null && state.undo_label != null ? _("Undo %s").printf (state.undo_label) : _("Undo"));
-        redo_button.tooltip_markup = OculusCraft.Application.accel_tooltip ("win.redo",
+        redo_button.tooltip_markup = OrbylisCraft.Application.accel_tooltip ("win.redo",
             state != null && state.redo_label != null ? _("Redo %s").printf (state.redo_label) : _("Redo"));
         save_action.set_enabled (state != null);
         save_as_action.set_enabled (state != null);
@@ -1479,7 +1479,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
             activates_default = true
         };
         spin.update_property (Gtk.AccessibleProperty.LABEL, _("Page Number"), -1);
-        var dialog = new OculusCraft.AlertDialog (_("Go to Page"),
+        var dialog = new OrbylisCraft.AlertDialog (_("Go to Page"),
             ngettext ("This document has %d page.", "This document has %d pages.", document_view.page_count)
                 .printf (document_view.page_count)) {
             extra_child = spin,
@@ -1487,7 +1487,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         };
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("go", _("Go"));
-        dialog.set_response_appearance ("go", OculusCraft.Appearance.SUGGESTED);
+        dialog.set_response_appearance ("go", OrbylisCraft.Appearance.SUGGESTED);
         dialog.default_response = "go";
         dialog.close_response = "cancel";
         dialog.response.connect ((response) => {
@@ -1502,13 +1502,13 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
 
     /** Forgets the formatting saved with Set As Default: new documents use the built-in formatting again. */
     private async void confirm_reset_defaults () {
-        var dialog = new OculusCraft.AlertDialog (_("Reset Default Formatting?"),
+        var dialog = new OrbylisCraft.AlertDialog (_("Reset Default Formatting?"),
             _("New documents will use Quill’s built-in fonts, styles and page setup again. Documents that are already open don’t change.")) {
             icon_name = "edit-undo"
         };
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("reset", _("Reset"));
-        dialog.set_response_appearance ("reset", OculusCraft.Appearance.DESTRUCTIVE);
+        dialog.set_response_appearance ("reset", OrbylisCraft.Appearance.DESTRUCTIVE);
         dialog.default_response = "cancel";
         dialog.close_response = "cancel";
         if ((yield dialog.choose (this)) != "reset") {
@@ -1538,7 +1538,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         }
         var family = new Gtk.DropDown (families, null) { selected = inter, enable_search = true };
         var size = new Gtk.SpinButton.with_range (6, 96, 1) { value = 12 };
-        var form = new OculusCraft.Form ();
+        var form = new OrbylisCraft.Form ();
         form.section (_("Font"));
         form.row (_("Font:"), family);
         form.row (_("Size:"), size);
@@ -1546,7 +1546,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         var picked_size = 12.0;
         family.notify["selected"].connect (() => { picked_family = names[family.selected]; });
         size.value_changed.connect (() => { picked_size = size.value; });
-        var dialog = new OculusCraft.Panel (_("Default Font"), form, 0, _("Set As Default"));
+        var dialog = new OrbylisCraft.Panel (_("Default Font"), form, 0, _("Set As Default"));
         dialog.applied.connect (() => {
             var b = new Json.Builder ();
             b.begin_object ().set_member_name ("scope").add_string_value ("new");
@@ -1569,7 +1569,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         var align = new Gtk.DropDown.from_strings ({ _("Left"), _("Centered"), _("Right"), _("Justified") });
         var before = new Gtk.SpinButton.with_range (0, 72, 1) { value = 0 };
         var after = new Gtk.SpinButton.with_range (0, 72, 1) { value = 8 };
-        var form = new OculusCraft.Form ();
+        var form = new OrbylisCraft.Form ();
         form.section (_("Paragraph"));
         form.row (_("Alignment:"), align);
         form.row (_("Space before (pt):"), before);
@@ -1581,7 +1581,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         align.notify["selected"].connect (() => { picked_align = align.selected; });
         before.value_changed.connect (() => { picked_before = before.value; });
         after.value_changed.connect (() => { picked_after = after.value; });
-        var dialog = new OculusCraft.Panel (_("Default Paragraph"), form, 0, _("Set As Default"));
+        var dialog = new OrbylisCraft.Panel (_("Default Paragraph"), form, 0, _("Set As Default"));
         dialog.applied.connect (() => {
             var b = new Json.Builder ();
             b.begin_object ().set_member_name ("scope").add_string_value ("new");
@@ -1626,7 +1626,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
             Application.settings.set_string ("open-zoom", zoom_row.selected == 1 ? "fit-width" : "actual");
         });
 
-        var form = new OculusCraft.Form ();
+        var form = new OrbylisCraft.Form ();
         form.section (_("Saving"));
         form.row (_("Default file format:"), format_row);
         form.section (_("View"));
@@ -1641,11 +1641,11 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         var reset = new Gtk.Button.with_label (_("Reset Default Formatting…"));
         reset.clicked.connect (() => confirm_reset_defaults.begin ());
         form.option (reset);
-        new OculusCraft.Panel (_("Preferences"), form).show_over (this);
+        new OrbylisCraft.Panel (_("Preferences"), form).show_over (this);
     }
 
     private void show_shortcuts () {
-        var grid = new OculusCraft.Form ();
+        var grid = new OrbylisCraft.Form ();
         grid.section (_("Documents"));
         grid.shortcut (_("New Document"), "win.new", null);
         grid.shortcut (_("New from Template…"), "win.new-from-template", null);
@@ -1714,7 +1714,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
     }
 
     private void show_about () {
-        show_about_dialog ("com.oculusdesktop.quill", VERSION,
+        show_about_dialog ("org.orbylis.quill", VERSION,
             _("Write and edit documents. Quill is not affiliated with or endorsed by Microsoft."),
             _("Document engine"), { "WordCraft https://github.com/storytold/wordcraft" });
     }
@@ -1757,7 +1757,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         return document_view.page_count == 0;
     }
 
-    protected override OculusCraft.DocumentWindow new_window () {
+    protected override OrbylisCraft.DocumentWindow new_window () {
         return new MainWindow (application);
     }
 
@@ -1772,7 +1772,7 @@ public class Quill.MainWindow : OculusCraft.DocumentWindow {
         window.load_document.begin (file);
     }
 
-    public override void recover (OculusCraft.Recovery.Entry entry) {
+    public override void recover (OrbylisCraft.Recovery.Entry entry) {
         pending_recovery = entry;
         base.recover (entry);
     }

@@ -1,12 +1,12 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the com.oculusdesktop.quill package.
+# This file is distributed under the same license as the org.orbylis.quill package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: com.oculusdesktop.quill\n"
+"Project-Id-Version: org.orbylis.quill\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-17 22:46-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
@@ -27,13 +27,13 @@ msgid "Start a new document"
 msgstr ""
 
 #: src/MainWindow.vala:71 src/MainWindow.vala:114 src/MainWindow.vala:1386
-#: data/com.oculusdesktop.quill.desktop.in:5
-#: data/com.oculusdesktop.quill.metainfo.xml.in:9
+#: data/org.orbylis.quill.desktop.in:5
+#: data/org.orbylis.quill.metainfo.xml.in:9
 msgid "Quill"
 msgstr ""
 
 #: src/MainWindow.vala:91 src/MainWindow.vala:138 src/MainWindow.vala:1324
-#: data/com.oculusdesktop.quill.desktop.in:22
+#: data/org.orbylis.quill.desktop.in:22
 msgid "New Document"
 msgstr ""
 
@@ -103,7 +103,7 @@ msgstr ""
 #: src/MainWindow.vala:628 src/MainWindow.vala:1166 src/MainWindow.vala:1185
 #: src/MainWindow.vala:1506 src/MainWindow.vala:1529
 #: src/Widgets/InsertDialogs.vala:17 src/Widgets/ReviewDialogs.vala:40
-#: subprojects/oculus-craft/src/Dialogs.vala:117
+#: subprojects/orbylis-craft/src/Dialogs.vala:117
 msgid "Cancel"
 msgstr ""
 
@@ -453,7 +453,7 @@ msgid "New from Template"
 msgstr ""
 
 #: src/MainWindow.vala:895 src/Widgets/StylesDialog.vala:240
-#: subprojects/oculus-craft/src/TemplateChooser.vala:78
+#: subprojects/orbylis-craft/src/TemplateChooser.vala:78
 msgid "Create"
 msgstr ""
 
@@ -944,7 +944,7 @@ msgstr ""
 
 #: src/MainWindow.vala:1744 src/Widgets/AdvancedDialogs.vala:44
 #: src/Widgets/AdvancedDialogs.vala:373 src/Widgets/ReviewDialogs.vala:69
-#: subprojects/oculus-craft/src/Dialogs.vala:122
+#: subprojects/orbylis-craft/src/Dialogs.vala:122
 msgid "Close"
 msgstr ""
 
@@ -1053,7 +1053,7 @@ msgstr ""
 #: src/Widgets/InsertDialogs.vala:308 src/Widgets/InsertDialogs.vala:354
 #: src/Widgets/InsertDialogs.vala:391 src/Widgets/InsertDialogs.vala:490
 #: src/Widgets/InsertDialogs.vala:568 src/Widgets/InsertDialogs.vala:592
-#: subprojects/oculus-craft/src/WordArt.vala:182
+#: subprojects/orbylis-craft/src/WordArt.vala:182
 msgid "Insert"
 msgstr ""
 
@@ -1485,7 +1485,7 @@ msgstr ""
 #: src/Widgets/DesignDialog.vala:53 src/Widgets/DesignDialog.vala:62
 #: src/Widgets/DesignDialog.vala:67 src/Widgets/ObjectDialogs.vala:139
 #: src/Widgets/ReviewDialogs.vala:204
-#: subprojects/oculus-craft/src/WordArt.vala:172
+#: subprojects/orbylis-craft/src/WordArt.vala:172
 msgid "None"
 msgstr ""
 
@@ -2118,7 +2118,7 @@ msgstr ""
 
 #: src/Widgets/InsertDialogs.vala:296 src/Widgets/InsertDialogs.vala:586
 #: src/Widgets/StylesDialog.vala:225
-#: subprojects/oculus-craft/src/WordArt.vala:162
+#: subprojects/orbylis-craft/src/WordArt.vala:162
 msgid "Text"
 msgstr ""
 
@@ -2966,238 +2966,238 @@ msgstr ""
 msgid "Document"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.desktop.in:6
+#: data/org.orbylis.quill.desktop.in:6
 msgid "Word Processor"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.desktop.in:7
-#: data/com.oculusdesktop.quill.metainfo.xml.in:10
+#: data/org.orbylis.quill.desktop.in:7
+#: data/org.orbylis.quill.metainfo.xml.in:10
 msgid "Write and edit documents"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.desktop.in:9
+#: data/org.orbylis.quill.desktop.in:9
 msgid "word;processor;document;docx;doc;odt;rtf;writer;office;text;"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:12
+#: data/org.orbylis.quill.metainfo.xml.in:12
 msgid ""
-"Quill is a word processor for Oculus Desktop. Open a document, write, format "
+"Quill is a word processor for Orbylis Desktop. Open a document, write, format "
 "and lay it out, and save it again."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:14
+#: data/org.orbylis.quill.metainfo.xml.in:14
 msgid ""
 "Opens and saves DOCX, ODT, RTF, HTML, Markdown and plain text, and opens "
 "legacy DOC files"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:15
+#: data/org.orbylis.quill.metainfo.xml.in:15
 msgid ""
 "Real pages with zoom, a ruler for margins, indents and tabs, and split or "
 "side-by-side views"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:16
+#: data/org.orbylis.quill.metainfo.xml.in:16
 msgid ""
 "Fonts, colours, lists, alignment, spacing and styles, with a style manager"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:17
+#: data/org.orbylis.quill.metainfo.xml.in:17
 msgid ""
 "Tables, pictures, shapes, charts, equations, text boxes, headers, footers "
 "and page numbers"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:18
+#: data/org.orbylis.quill.metainfo.xml.in:18
 msgid ""
 "Footnotes, tables of contents and authorities, citations and bibliographies, "
 "indexes and cross-references"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:19
+#: data/org.orbylis.quill.metainfo.xml.in:19
 msgid ""
 "Spell checking, comments, tracked changes, compare, version history, "
 "document protection and encryption"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:20
+#: data/org.orbylis.quill.metainfo.xml.in:20
 msgid ""
 "Mail merge, envelopes and labels, content controls, and Read Aloud with the "
 "sentence highlighted"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:21
+#: data/org.orbylis.quill.metainfo.xml.in:21
 msgid "Exports to PDF and prints"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:23
+#: data/org.orbylis.quill.metainfo.xml.in:23
 msgid ""
-"Quill's interface is native to Oculus Desktop and works with screen readers. "
+"Quill's interface is native to Orbylis Desktop and works with screen readers. "
 "Documents are laid out and rendered by the open-source WordCraft engine, "
 "which is available under the MIT or Apache-2.0 licenses."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:24
+#: data/org.orbylis.quill.metainfo.xml.in:24
 msgid ""
 "Complex documents may not look exactly as they do in other word processors. "
 "Quill is not affiliated with or endorsed by Microsoft."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:32
+#: data/org.orbylis.quill.metainfo.xml.in:32
 msgid "word processor"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:33
+#: data/org.orbylis.quill.metainfo.xml.in:33
 msgid "document"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:34
+#: data/org.orbylis.quill.metainfo.xml.in:34
 msgid "docx"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:35
+#: data/org.orbylis.quill.metainfo.xml.in:35
 msgid "odt"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:36
+#: data/org.orbylis.quill.metainfo.xml.in:36
 msgid "writer"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:37
+#: data/org.orbylis.quill.metainfo.xml.in:37
 msgid "office"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:42
+#: data/org.orbylis.quill.metainfo.xml.in:42
 msgid "Editing a document"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:46
+#: data/org.orbylis.quill.metainfo.xml.in:46
 msgid "Finding text"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:50
+#: data/org.orbylis.quill.metainfo.xml.in:50
 msgid "Dark style"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:86
-msgid "Oculus Desktop Project"
+#: data/org.orbylis.quill.metainfo.xml.in:86
+msgid "Orbylis Desktop Project"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:92
+#: data/org.orbylis.quill.metainfo.xml.in:92
 msgid ""
 "Internal: shares more code with Cellmere (startup, recovery, printing and "
 "styling). No visible changes."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:97
+#: data/org.orbylis.quill.metainfo.xml.in:97
 msgid "New from Template, and an updated document engine:"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:99
+#: data/org.orbylis.quill.metainfo.xml.in:99
 msgid ""
 "File › New from Template (Ctrl+Shift+N) starts a letter, résumé, report or "
 "sample document, with a preview of each"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:100
+#: data/org.orbylis.quill.metainfo.xml.in:100
 msgid ""
 "Updated to WordCraft 0.21: Inter is the default font, and many layout, "
 "table, PDF and accessibility fixes"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:101
+#: data/org.orbylis.quill.metainfo.xml.in:101
 msgid "New Document from the welcome screen opens in the same window"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:107
+#: data/org.orbylis.quill.metainfo.xml.in:107
 msgid ""
 "Documents on online accounts such as OneDrive can now be saved, not just "
 "opened."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:112
+#: data/org.orbylis.quill.metainfo.xml.in:112
 msgid ""
 "Opening a document on an online account such as OneDrive from Files now "
 "works."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:117
+#: data/org.orbylis.quill.metainfo.xml.in:117
 msgid ""
 "Documents on online accounts such as OneDrive now open when you choose Quill "
 "in Files."
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:122
+#: data/org.orbylis.quill.metainfo.xml.in:122
 msgid "Feature parity with the WordCraft engine and a pass over the interface:"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:124
+#: data/org.orbylis.quill.metainfo.xml.in:124
 msgid ""
 "Formatting, styles and a style manager, a ruler, and split and side-by-side "
 "views"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:125
+#: data/org.orbylis.quill.metainfo.xml.in:125
 msgid ""
 "Tables, pictures, shapes, equations, charts, references, tables of "
 "authorities and sources"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:126
+#: data/org.orbylis.quill.metainfo.xml.in:126
 msgid ""
 "Version history, password encryption, content controls, envelopes, labels "
 "and merge rules"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:127
+#: data/org.orbylis.quill.metainfo.xml.in:127
 msgid ""
 "Review tools: spelling, comments, tracked changes, compare, and Read Aloud "
 "with a highlighted sentence"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:128
+#: data/org.orbylis.quill.metainfo.xml.in:128
 msgid ""
 "Dialogs and toolbars follow the elementary design guidelines; screen readers "
 "get the document text, page labels and named controls"
 msgstr ""
 
-#: data/com.oculusdesktop.quill.metainfo.xml.in:134
+#: data/org.orbylis.quill.metainfo.xml.in:134
 msgid "First preview: open, view, edit and save documents, and export to PDF."
 msgstr ""
 
 #. A picture of the document, not a control: screen readers skip it.
-#: subprojects/oculus-craft/src/TemplateChooser.vala:52
+#: subprojects/orbylis-craft/src/TemplateChooser.vala:52
 msgid "Preview"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:118
+#: subprojects/orbylis-craft/src/WordArt.vala:118
 msgid "WordArt text"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:128
+#: subprojects/orbylis-craft/src/WordArt.vala:128
 msgid "WordArt styles"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:130
+#: subprojects/orbylis-craft/src/WordArt.vala:130
 msgid "Abc"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:163
+#: subprojects/orbylis-craft/src/WordArt.vala:163
 msgid "Text:"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:165
+#: subprojects/orbylis-craft/src/WordArt.vala:165
 msgid "Style"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:170
+#: subprojects/orbylis-craft/src/WordArt.vala:170
 msgid "Keep"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:177
+#: subprojects/orbylis-craft/src/WordArt.vala:177
 msgid "Text transform"
 msgstr ""
 
-#: subprojects/oculus-craft/src/WordArt.vala:179
+#: subprojects/orbylis-craft/src/WordArt.vala:179
 msgid "Transform:"
 msgstr ""

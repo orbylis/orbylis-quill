@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -8,7 +8,7 @@
 // The engine session is not thread-safe, and layout plus rasterising a page can take long enough
 // to freeze the UI. So one dedicated worker thread creates, uses and frees the engine session;
 // every other thread talks to it through a job queue and gets results back on the main loop.
-public class Quill.Engine.Session : OculusCraft.EngineSession {
+public class Quill.Engine.Session : OrbylisCraft.EngineSession {
     /** A page's size in CSS pixels (96 per inch) at 100% zoom. */
     public struct PageSize {
         public int width;
@@ -224,7 +224,7 @@ public class Quill.Engine.Session : OculusCraft.EngineSession {
         unowned uint8[] pixels = (uint8[]) image.pixels ();
         pixels.length = (int) image.len ();
         // Copied: the image is freed when the caller's job ends.
-        var texture = OculusCraft.Raster.texture (pixels, (int) image.width (), (int) image.height (), image.stride ());
+        var texture = OrbylisCraft.Raster.texture (pixels, (int) image.width (), (int) image.height (), image.stride ());
         return new Rendered () { texture = texture, revision = image.revision () };
     }
 }

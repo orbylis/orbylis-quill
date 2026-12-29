@@ -1,26 +1,26 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-public class Quill.Application : OculusCraft.Application {
+public class Quill.Application : OrbylisCraft.Application {
     public static GLib.Settings settings;
-    public static OculusCraft.Recovery recovery;
+    public static OrbylisCraft.Recovery recovery;
 
     static construct {
-        settings = new Settings ("com.oculusdesktop.quill");
+        settings = new Settings ("org.orbylis.quill");
         GLib.Intl.setlocale (LocaleCategory.ALL, "");
         GLib.Intl.bindtextdomain (GETTEXT_PACKAGE, LOCALEDIR);
         GLib.Intl.bind_textdomain_codeset (GETTEXT_PACKAGE, "UTF-8");
         GLib.Intl.textdomain (GETTEXT_PACKAGE);
-        recovery = new OculusCraft.Recovery ("quill", _("Untitled Document"), { "docx" });
+        recovery = new OrbylisCraft.Recovery ("quill", _("Untitled Document"), { "docx" });
     }
 
     public Application () {
-        base ("com.oculusdesktop.quill", _("Start a new document"));
+        base ("org.orbylis.quill", _("Start a new document"));
     }
 
-    protected override OculusCraft.AppWindow create_window () {
+    protected override OrbylisCraft.AppWindow create_window () {
         return new MainWindow (this);
     }
 

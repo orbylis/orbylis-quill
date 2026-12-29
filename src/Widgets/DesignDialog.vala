@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Design: the document-wide look. Every choice starts at "Keep Current", so Apply only changes what
 // was asked for.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.DesignDialog {
     private const string[] STYLE_SETS = { "default", "basic", "lines", "shaded", "casual", "centered", "minimalist", "title" };

@@ -379,7 +379,7 @@ dependencies = [
 [[package]]
 name = "craft-atomic"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "rustix",
  "winapi-util",
@@ -388,12 +388,12 @@ dependencies = [
 [[package]]
 name = "craft-cfb"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 
 [[package]]
 name = "craft-cms"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "md-5",
  "rayon",
@@ -402,12 +402,12 @@ dependencies = [
 [[package]]
 name = "craft-codepage"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 
 [[package]]
 name = "craft-color"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "serde",
 ]
@@ -415,7 +415,7 @@ dependencies = [
 [[package]]
 name = "craft-color-transform"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-cms",
  "craft-color",
@@ -425,7 +425,7 @@ dependencies = [
 [[package]]
 name = "craft-dds"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "rayon",
 ]
@@ -433,7 +433,7 @@ dependencies = [
 [[package]]
 name = "craft-doc-binary"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "chrono",
  "craft-cfb",
@@ -450,7 +450,7 @@ dependencies = [
 [[package]]
 name = "craft-docx"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "base64 0.23.1",
  "chrono",
@@ -470,7 +470,7 @@ dependencies = [
 [[package]]
 name = "craft-drawingml"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "chrono",
  "craft-xml",
@@ -482,7 +482,7 @@ dependencies = [
 [[package]]
 name = "craft-flow"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-wordmodel",
  "image",
@@ -492,7 +492,7 @@ dependencies = [
 [[package]]
 name = "craft-font-catalog"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-font-os-windows",
  "fontique",
@@ -508,7 +508,7 @@ dependencies = [
 [[package]]
 name = "craft-font-os-windows"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "windows",
  "windows-registry",
@@ -518,7 +518,7 @@ dependencies = [
 [[package]]
 name = "craft-font-store"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "brotli-decompressor 5.0.3",
  "cap-primitives",
@@ -542,7 +542,7 @@ dependencies = [
 [[package]]
 name = "craft-host"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "bitflags",
  "craft-i18n",
@@ -554,7 +554,7 @@ dependencies = [
 [[package]]
 name = "craft-html"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-codepage",
  "craft-flow",
@@ -567,7 +567,7 @@ dependencies = [
 [[package]]
 name = "craft-i18n"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "brotli",
  "brotli-decompressor 6.3.1",
@@ -596,7 +596,7 @@ dependencies = [
 [[package]]
 name = "craft-image-codecs"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "bytemuck",
  "craft-color",
@@ -627,7 +627,7 @@ dependencies = [
 [[package]]
 name = "craft-jpeg"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "thiserror",
 ]
@@ -635,7 +635,7 @@ dependencies = [
 [[package]]
 name = "craft-keymap"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-host",
  "craft-i18n",
@@ -649,7 +649,7 @@ dependencies = [
 [[package]]
 name = "craft-latex"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-flow",
  "craft-math",
@@ -660,7 +660,7 @@ dependencies = [
 [[package]]
 name = "craft-markdown"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-flow",
  "craft-html",
@@ -670,7 +670,7 @@ dependencies = [
 [[package]]
 name = "craft-math"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-xml",
  "roxmltree",
@@ -680,7 +680,7 @@ dependencies = [
 [[package]]
 name = "craft-metadata"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "brotli-decompressor 6.3.1",
  "chrono",
@@ -692,7 +692,7 @@ dependencies = [
 [[package]]
 name = "craft-metafile"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "encoding_rs",
  "image",
@@ -703,7 +703,7 @@ dependencies = [
 [[package]]
 name = "craft-mime"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "chardetng",
  "chrono",
@@ -714,7 +714,7 @@ dependencies = [
 [[package]]
 name = "craft-odf"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "aes",
  "base64 0.23.1",
@@ -741,7 +741,7 @@ dependencies = [
 [[package]]
 name = "craft-ods"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-odf",
  "craft-sheet",
@@ -752,7 +752,7 @@ dependencies = [
 [[package]]
 name = "craft-offcrypto"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "aes",
  "base64 0.23.1",
@@ -769,7 +769,7 @@ dependencies = [
 [[package]]
 name = "craft-opc"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-xml",
  "craft-zip",
@@ -780,7 +780,7 @@ dependencies = [
 [[package]]
 name = "craft-pdf"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "krilla",
  "serde",
@@ -790,7 +790,7 @@ dependencies = [
 [[package]]
 name = "craft-proof"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "log",
  "miniz_oxide 0.9.1",
@@ -801,7 +801,7 @@ dependencies = [
 [[package]]
 name = "craft-rtf"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-codepage",
  "craft-flow",
@@ -814,17 +814,17 @@ dependencies = [
 [[package]]
 name = "craft-sheet"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 
 [[package]]
 name = "craft-ssip"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 
 [[package]]
 name = "craft-tiff"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "serde",
  "thiserror",
@@ -834,12 +834,12 @@ dependencies = [
 [[package]]
 name = "craft-tracked"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 
 [[package]]
 name = "craft-ui-macros"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "proc-macro-crate",
  "proc-macro2",
@@ -850,7 +850,7 @@ dependencies = [
 [[package]]
 name = "craft-wordmodel"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "base64 0.23.1",
  "craft-math",
@@ -864,7 +864,7 @@ dependencies = [
 [[package]]
 name = "craft-xls"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-cfb",
  "craft-sheet",
@@ -877,7 +877,7 @@ dependencies = [
 [[package]]
 name = "craft-xlsx"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "craft-drawingml",
  "craft-opc",
@@ -889,7 +889,7 @@ dependencies = [
 [[package]]
 name = "craft-xml"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "quick-xml",
  "serde",
@@ -899,7 +899,7 @@ dependencies = [
 [[package]]
 name = "craft-zip"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "flate2",
  "thiserror",
@@ -1815,7 +1815,7 @@ dependencies = [
 [[package]]
 name = "krilla"
 version = "0.8.2"
-source = "git+https://github.com/oculus-desktop/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
+source = "git+https://github.com/orbylis/craft-libs?rev=3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11#3e0c3c968245c5e1ef3b2af8d5d63e67975a9b11"
 dependencies = [
  "base64 0.22.1",
  "bumpalo",
@@ -2070,9 +2070,9 @@ dependencies = [
 ]
 
 [[package]]
-name = "oculus-craft-ffi"
+name = "orbylis-craft-ffi"
 version = "0.1.0"
-source = "git+https://github.com/oculus-desktop/oculus-craft?rev=a078844b98d83d26cf53a24e1a10ef98c8a442d1#a078844b98d83d26cf53a24e1a10ef98c8a442d1"
+source = "git+https://github.com/orbylis/orbylis-craft?rev=a078844b98d83d26cf53a24e1a10ef98c8a442d1#a078844b98d83d26cf53a24e1a10ef98c8a442d1"
 dependencies = [
  "serde_json",
 ]
@@ -2239,7 +2239,7 @@ name = "quill-engine"
 version = "0.1.0"
 dependencies = [
  "kurbo",
- "oculus-craft-ffi",
+ "orbylis-craft-ffi",
  "serde_json",
  "wordcraft-engine",
 ]
@@ -3365,7 +3365,7 @@ checksum = "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
 [[package]]
 name = "wordcraft-doc"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "base64 0.23.1",
  "craft-codepage",
@@ -3382,7 +3382,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-docbin"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "craft-doc-binary",
  "craft-wordmodel",
@@ -3394,7 +3394,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-docx"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "craft-docx",
  "craft-wordmodel",
@@ -3408,7 +3408,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-engine"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "chrono",
  "craft-codepage",
@@ -3446,7 +3446,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-fonts"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "brotli-decompressor 5.0.3",
  "harfrust 0.15.0",
@@ -3462,7 +3462,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-formats"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "chrono",
  "craft-flow",
@@ -3490,7 +3490,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-geom"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "craft-image-codecs",
  "craft-tiff",
@@ -3501,7 +3501,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-layout"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "craft-metafile",
  "craft-proof",
@@ -3522,7 +3522,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-pdf"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "chrono",
  "craft-metafile",
@@ -3541,7 +3541,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-render"
 version = "0.22.0"
-source = "git+https://github.com/oculus-desktop/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
+source = "git+https://github.com/orbylis/wordcraft?rev=fada16eb9614273af269a309eb01af694c2e29f3#fada16eb9614273af269a309eb01af694c2e29f3"
 dependencies = [
  "craft-metafile",
  "image",

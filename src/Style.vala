@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -12,9 +12,9 @@ namespace Quill.Style {
         return new Marble.Brand ("#426fc2", "#2b579a");
     }
 
-    /** Loads the app's CSS (the shared rules come from liboculuscraft). Call once the display exists. */
+    /** Loads the app's CSS (the shared rules come from liborbyliscraft). Call once the display exists. */
     public void load () {
-        OculusCraft.Style.load ("quill", """
+        OrbylisCraft.Style.load ("quill", """
             quill-page {
                 box-shadow: 0 0 0 1px alpha(black, 0.10),
                             0 1px 3px alpha(black, 0.16),
@@ -33,7 +33,7 @@ namespace Quill.Style {
             }
 
             /* The header bar's popover colour would otherwise make disabled entries look usable. */
-            window.oculus-brand headerbar popover modelbutton:disabled {
+            window.orbylis-brand headerbar popover modelbutton:disabled {
                 opacity: 0.45;
             }
 

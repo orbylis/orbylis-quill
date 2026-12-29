@@ -49,7 +49,7 @@ configure_file(
 stamped_metainfo = configure_file(
     input: meson.project_name() + '.metainfo.xml.in',
     output: meson.project_name() + '.stamped.metainfo.xml.in',
-    command: ['sh', oculuscraft_proj.get_variable('stamp_metainfo'), meson.project_source_root(), '@INPUT@'],
+    command: ['sh', orbyliscraft_proj.get_variable('stamp_metainfo'), meson.project_source_root(), '@INPUT@'],
     capture: true,
 )
 

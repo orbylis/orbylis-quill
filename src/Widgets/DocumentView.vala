@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -9,7 +9,7 @@
 // whole document. Only pages near the viewport are rasterised (on the engine's worker thread);
 // rasters of pages that scroll far away are released so memory stays bounded however long the
 // document is.
-public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
+public class Quill.DocumentView : Gtk.Box, OrbylisCraft.FindProvider {
     private const int PAGE_SPACING = 12;
     private const int PAGE_MARGIN = 18;
     /** Pages within this many viewport heights of the viewport are rasterised ahead of time. */
@@ -50,7 +50,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
 
     /** Rendered tiles of every page drawn in tiles, oldest dropped first when over the budget. */
     private const size_t TILE_CACHE_BYTES = 256 * 1024 * 1024;
-    private OculusCraft.LruCache<Engine.Session.Rendered> tiles = new OculusCraft.LruCache<Engine.Session.Rendered> (TILE_CACHE_BYTES);
+    private OrbylisCraft.LruCache<Engine.Session.Rendered> tiles = new OrbylisCraft.LruCache<Engine.Session.Rendered> (TILE_CACHE_BYTES);
     private HashTable<string, Cancellable> tile_requests = new HashTable<string, Cancellable> (str_hash, str_equal);
     /** How many tiles and whole pages the engine has drawn for this view, for tests and profiling. */
     public int tiles_rendered { get; private set; default = 0; }
@@ -67,7 +67,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
 
     private Gtk.IMMulticontext im;
     private Gtk.Button leave_button;
-    private OculusCraft.FindBar find_bar;
+    private OrbylisCraft.FindBar find_bar;
     private bool painter_armed = false;
     private FormatBar format_bar;
     /** The font families the engine offers. */
@@ -134,7 +134,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
 
         append (build_format_bar ());
         append (build_ruler ());
-        find_bar = new OculusCraft.FindBar (this);
+        find_bar = new OrbylisCraft.FindBar (this);
         append (find_bar);
         // The page indicator floats over the document and steps aside when the pointer nears it.
         var overlay = new Gtk.Overlay () {
@@ -1182,7 +1182,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
     }
 
     /** JSON for the engine's find and replace commands: the text and the option toggles. */
-    private static string find_params (string text, OculusCraft.FindOptions options, string? with = null) {
+    private static string find_params (string text, OrbylisCraft.FindOptions options, string? with = null) {
         var b = new Json.Builder ();
         b.begin_object ();
         b.set_member_name ("text").add_string_value (text);
@@ -1209,7 +1209,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
         }
     }
 
-    public async string? replace_match (string text, string with, OculusCraft.FindOptions options, bool all) {
+    public async string? replace_match (string text, string with, OrbylisCraft.FindOptions options, bool all) {
         var result = yield run (all ? "edit.replaceAll" : "edit.replace", find_params (text, options, with));
         if (!result.ok) {
             return null;
@@ -1222,7 +1222,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
         return left >= 0 ? ngettext ("%d match left", "%d matches left", left).printf (left) : null;
     }
 
-    public async string? find_match (string text, OculusCraft.FindOptions options, bool forward) {
+    public async string? find_match (string text, OrbylisCraft.FindOptions options, bool forward) {
         var params = find_params (text, options);
         var counted = yield run ("edit.find", params, false);
         int count = int_member (counted.ok ? counted.result : null, "count", -1);
@@ -1501,7 +1501,7 @@ public class Quill.DocumentView : Gtk.Box, OculusCraft.FindProvider {
             }
         });
         pages_box.add_controller (motion);
-        OculusCraft.Style.add_context_menu_keys (canvas, () => show_context_menu_at_caret ());
+        OrbylisCraft.Style.add_context_menu_keys (canvas, () => show_context_menu_at_caret ());
 
         // Text dropped from another app lands where it is dropped.
         var drop = new Gtk.DropTarget (typeof (string), Gdk.DragAction.COPY);

@@ -1,5 +1,5 @@
 project(
-    'com.oculusdesktop.quill',
+    'org.orbylis.quill',
     'vala', 'c',
     version: '27.0',
     meson_version: '>=0.58.0'
@@ -7,13 +7,13 @@ project(
 
 gnome = import('gnome')
 
-# Shared dialogs and helpers (liboculuscraft.so.1), built as a subproject: ./subprojects/oculus-craft is a
+# Shared dialogs and helpers (liborbyliscraft.so.1), built as a subproject: ./subprojects/orbylis-craft is a
 # symlink to the sibling checkout for development, and a git source in the Flatpak manifest.
-oculuscraft_proj = subproject('oculus-craft')
-oculuscraft_dep = oculuscraft_proj.get_variable('oculuscraft_dep')
-add_project_arguments('--vapidir', oculuscraft_proj.get_variable('oculuscraft_vapidir'), language: 'vala')
+orbyliscraft_proj = subproject('orbylis-craft')
+orbyliscraft_dep = orbyliscraft_proj.get_variable('orbyliscraft_dep')
+add_project_arguments('--vapidir', orbyliscraft_proj.get_variable('orbyliscraft_vapidir'), language: 'vala')
 # Targets that compile the app's UI add this (the pure-logic tests do not link GTK).
-craft_vala_args = ['--pkg', 'oculuscraft-1']
+craft_vala_args = ['--pkg', 'orbyliscraft-1']
 i18n = import('i18n')
 
 add_project_arguments('-DGETTEXT_PACKAGE="@0@"'.format (meson.project_name()), language:'c')
@@ -22,7 +22,7 @@ config_data = configuration_data()
 config_data.set_quoted('LOCALEDIR', join_paths(get_option('prefix'), get_option('localedir')))
 config_data.set_quoted('GETTEXT_PACKAGE', meson.project_name())
 # The release this source is built from: the 27.0-N tag CI put on it
-app_version = run_command('sh', oculuscraft_proj.get_variable('app_version'), meson.project_source_root(),
+app_version = run_command('sh', orbyliscraft_proj.get_variable('app_version'), meson.project_source_root(),
     check: true).stdout().strip()
 config_data.set_quoted('VERSION', app_version)
 config_file = configure_file(
@@ -74,7 +74,7 @@ app_deps = [
     dependency('granite-9'),
     dependency('marble-9'),
     dependency('marble-core-1'),
-    oculuscraft_dep,
+    orbyliscraft_dep,
     dependency('gtk4', version: '>= 4.12'),
     dependency('libadwaita-1', version: '>=1.8.0'),
     dependency('poppler-glib'),

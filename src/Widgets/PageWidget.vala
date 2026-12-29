@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -44,7 +44,7 @@ public class Quill.PageWidget : Gtk.Widget {
         public int raster_width;
         public int raster_height;
     }
-    private OculusCraft.LruCache<Engine.Session.Rendered>? tile_cache = null;
+    private OrbylisCraft.LruCache<Engine.Session.Rendered>? tile_cache = null;
     private TileLayer current_layer;
     private TileLayer previous_layer;
     private bool has_tiles = false;
@@ -164,7 +164,7 @@ public class Quill.PageWidget : Gtk.Widget {
      * Draws this page in tiles from `cache` at `scale` (the view's zoom is `zoom`); `raster_width` x
      * `raster_height` is the page's raster at that scale.
      */
-    public void use_tiles (OculusCraft.LruCache<Engine.Session.Rendered> cache, double scale, double zoom,
+    public void use_tiles (OrbylisCraft.LruCache<Engine.Session.Rendered> cache, double scale, double zoom,
                            int raster_width, int raster_height) {
         tile_cache = cache;
         if (has_tiles && ViewMath.same_scale (current_layer.scale, scale)) {

@@ -1,10 +1,10 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Page-level dialogs: Page Setup and Word Count.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.PageDialogs {
     private const string[] PAPER_NAMES = { "Letter", "Legal", "A4", "A5" };

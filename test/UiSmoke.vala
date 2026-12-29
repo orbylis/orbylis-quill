@@ -1,5 +1,5 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
@@ -786,7 +786,7 @@ void test_ask_tools () {
     }
     assert_null (registry.find ("document.edit_range"));
     assert_nonnull (registry.find ("document.replace_selection"));
-    var runner = new Marble.ToolRunner (new Marble.ModelsClient ("/nonexistent/api.sock"), registry, "com.oculusdesktop.quill");
+    var runner = new Marble.ToolRunner (new Marble.ModelsClient ("/nonexistent/api.sock"), registry, "org.orbylis.quill");
     runner.log_func = (a, t, title) => {};
 
     // The question was asked about the selection as it stood

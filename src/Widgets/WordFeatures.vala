@@ -1,11 +1,11 @@
 /*
- * Copyright 2026 Oculus Desktop Project
+ * Copyright 2026 Orbylis Desktop Project
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
 // Table styles, paragraph borders, dates, drop caps, cover pages, picture cropping, embedded files and the
 // person's own templates: each gathers parameters and hands an engine command to the document view.
-using OculusCraft;
+using OrbylisCraft;
 
 namespace Quill.WordFeatures {
     private string json (Json.Builder b) {
@@ -28,13 +28,13 @@ namespace Quill.WordFeatures {
         return new Gtk.Box (Gtk.Orientation.VERTICAL, 8);
     }
 
-    private OculusCraft.AlertDialog show (DocumentView view, Gtk.Widget parent, string heading, string confirm,
+    private OrbylisCraft.AlertDialog show (DocumentView view, Gtk.Widget parent, string heading, string confirm,
                                           Gtk.Widget body) {
         InsertDialogs.enter_confirms (body);
-        var dialog = new OculusCraft.AlertDialog (heading, null) { extra_child = body, icon_name = "document-edit" };
+        var dialog = new OrbylisCraft.AlertDialog (heading, null) { extra_child = body, icon_name = "document-edit" };
         dialog.add_response ("cancel", _("Cancel"));
         dialog.add_response ("ok", confirm);
-        dialog.set_response_appearance ("ok", OculusCraft.Appearance.SUGGESTED);
+        dialog.set_response_appearance ("ok", OrbylisCraft.Appearance.SUGGESTED);
         dialog.default_response = "ok";
         dialog.close_response = "cancel";
         InsertDialogs.present_over (dialog, view, parent);
@@ -152,13 +152,13 @@ namespace Quill.WordFeatures {
             b.begin_object ().set_member_name ("kind").add_string_value (kinds[kind.selected])
                 .set_member_name ("style").add_string_value (lines[line.selected])
                 .set_member_name ("width").add_double_value (width.value)
-                .set_member_name ("color").add_string_value (OculusCraft.FormatControls.hex (colour.get_rgba ())).end_object ();
+                .set_member_name ("color").add_string_value (OrbylisCraft.FormatControls.hex (colour.get_rgba ())).end_object ();
             view.run.begin ("para.borders", json (b));
             if (clear.active) {
                 view.run.begin ("para.shading", "{\"color\":null,\"paragraph\":true}");
             } else if (shade.active) {
                 view.run.begin ("para.shading", "{\"color\":\"%s\",\"paragraph\":true}".printf (
-                    OculusCraft.FormatControls.hex (fill.get_rgba ())));
+                    OrbylisCraft.FormatControls.hex (fill.get_rgba ())));
             }
         });
     }
@@ -315,7 +315,7 @@ namespace Quill.WordFeatures {
     }
 
     private void problem (Gtk.Window parent, string? why) {
-        var dialog = new OculusCraft.AlertDialog (_("Couldn’t open the embedded file"), why);
+        var dialog = new OrbylisCraft.AlertDialog (_("Couldn’t open the embedded file"), why);
         dialog.add_response ("ok", _("OK"));
         dialog.present (parent);
     }

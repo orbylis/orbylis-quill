@@ -1,5 +1,5 @@
 build/
 engine/target/
 .render/
-subprojects/oculus-craft
+subprojects/orbylis-craft
 .flatpak-builder/

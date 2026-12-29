@@ -14,4 +14,4 @@ pkgconfig(mythes)
 mythes-devel
 mythes-en
 # Granite 9's look; without it the window tests run in GTK's Default theme, with other widget sizes
-oculus-stylesheet
+orbylis-stylesheet

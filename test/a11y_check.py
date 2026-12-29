@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Checks, over AT-SPI, that the document canvas exposes its text and caret to assistive technology.
-# Usage: a11y_check.py /path/to/com.oculusdesktop.quill   (needs a session with the accessibility bus)
+# Usage: a11y_check.py /path/to/org.orbylis.quill   (needs a session with the accessibility bus)
 import os, subprocess, sys, tempfile, time
 import gi
 gi.require_version("Atspi", "2.0")

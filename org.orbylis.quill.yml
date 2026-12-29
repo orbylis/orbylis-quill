@@ -1,11 +1,11 @@
-app-id: com.oculusdesktop.quill
-runtime: com.oculusdesktop.Platform
+app-id: org.orbylis.quill
+runtime: org.orbylis.Platform
 runtime-version: '27.0'
-sdk: com.oculusdesktop.Sdk
-# cargo and rustc; the Oculus SDK has no Rust of its own
+sdk: org.orbylis.Sdk
+# cargo and rustc; the Orbylis SDK has no Rust of its own
 sdk-extensions:
   - org.fedoraproject.Sdk.Extension.rust-stable
-command: com.oculusdesktop.quill
+command: org.orbylis.quill
 
 finish-args:
   - --share=ipc
@@ -16,9 +16,9 @@ finish-args:
   # it, so this shows only its socket directory, read-only (connecting needs no write access).
   - --filesystem=xdg-run/speech-dispatcher:ro
   # Ask: AI help for the selected text, from the desktop's model service over a private socket. No network.
-  - --filesystem=xdg-run/oculus-models
+  - --filesystem=xdg-run/orbylis-models
   # Starts the model service when AI is turned on, and finds out whether it is (Marble's AiGate)
-  - --talk-name=com.oculusdesktop.Models1
+  - --talk-name=org.orbylis.Models1
   # No broad filesystem access: documents are opened and saved through the file chooser portal.
 
 build-options:
@@ -34,13 +34,13 @@ modules:
       - type: dir
         path: .
         skip:
-          - subprojects/oculus-craft   # a development symlink; the real checkout is the next source
-      # liboculuscraft (shared dialogs and helpers), built by meson as a subproject. Pinned to a commit: bump
+          - subprojects/orbylis-craft   # a development symlink; the real checkout is the next source
+      # liborbyliscraft (shared dialogs and helpers), built by meson as a subproject. Pinned to a commit: bump
       # it together with any change to the API the app uses.
       - type: git
-        url: https://github.com/oculus-desktop/oculus-craft.git
+        url: https://github.com/orbylis/orbylis-craft.git
         commit: a078844b98d83d26cf53a24e1a10ef98c8a442d1
-        dest: subprojects/oculus-craft
+        dest: subprojects/orbylis-craft
       # Offline crates and git checkouts for the engine. Regenerate whenever engine/Cargo.lock changes:
       #   flatpak-cargo-generator.py engine/Cargo.lock -o cargo-sources.json
       - cargo-sources.json
