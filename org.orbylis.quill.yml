@@ -39,7 +39,7 @@ modules:
       # it together with any change to the API the app uses.
       - type: git
         url: https://github.com/orbylis/orbylis-craft.git
-        commit: a078844b98d83d26cf53a24e1a10ef98c8a442d1
+        commit: 647f6a42309eb18db1a1cdfa0363e7f80f096e15
         dest: subprojects/orbylis-craft
       # Offline crates and git checkouts for the engine. Regenerate whenever engine/Cargo.lock changes:
       #   flatpak-cargo-generator.py engine/Cargo.lock -o cargo-sources.json
